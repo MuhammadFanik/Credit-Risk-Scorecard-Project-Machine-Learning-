@@ -1,0 +1,111 @@
+Dummy
+Logistic
+kNN
+Naive Bayes
+Decision Tree
+Random Forest
+AdaBoost
+Gradient Boosting
+XGBoost
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/utils/validation.py:2691: UserWarning: X does not have valid feature names, but LGBMClassifier was fitted with feature names
+  warnings.warn(
+LightGBM
+CatBoost
+Voting
+Stacking
+Tuned Logistic
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/inspection/_partial_dependence.py:721: FutureWarning: The column 0 contains integer data. Partial dependence plots are not supported for integer data: this can lead to implicit rounding with NumPy arrays or even errors with newer pandas versions. Please convert numerical featuresto floating point dtypes ahead of time to avoid problems. This will raise ValueError in scikit-learn 1.9.
+  warnings.warn(
+/opt/pyvenv/lib/python3.13/site-packages/sklearn/inspection/_partial_dependence.py:721: FutureWarning: The column 1 contains integer data. Partial dependence plots are not supported for integer data: this can lead to implicit rounding with NumPy arrays or even errors with newer pandas versions. Please convert numerical featuresto floating point dtypes ahead of time to avoid problems. This will raise ValueError in scikit-learn 1.9.
+  warnings.warn(
+{
+  "mode": "SYNTHETIC SMOKE ONLY",
+  "n": 800,
+  "split": [
+    480,
+    160,
+    160
+  ],
+  "positive_rate": 0.45375,
+  "winner": "Tuned Logistic",
+  "threshold": 0.23,
+  "test": {
+    "roc_auc": 0.7997165800661313,
+    "pr_auc": 0.7529346905822711,
+    "brier": 0.1940937813349865,
+    "precision": 0.4897959183673469,
+    "recall": 0.9863013698630136,
+    "f1": 0.6545454545454545,
+    "cost": 80,
+    "confusion": [
+      12,
+      75,
+      1,
+      72
+    ]
+  },
+  "test_at_half": {
+    "roc_auc": 0.7997165800661313,
+    "pr_auc": 0.7529346905822711,
+    "brier": 0.1940937813349865,
+    "precision": 0.7272727272727273,
+    "recall": 0.6575342465753424,
+    "f1": 0.6906474820143885,
+    "cost": 143,
+    "confusion": [
+      69,
+      18,
+      25,
+      48
+    ]
+  },
+  "nested_auc": [
+    0.699889781136829,
+    0.6972130373169579,
+    0.6535669191919191
+  ],
+  "vif": {
+    "duration": 1.0014244958129006,
+    "amount": 1.0085749257145906,
+    "installment": 1.0069556717115673,
+    "credits": 1.004304507711854
+  },
+  "mcnemar": {
+    "discordant": [
+      0,
+      11
+    ],
+    "p": 0.0009765625
+  },
+  "scorecard_test": {
+    "roc_auc": 0.7990867579908676,
+    "pr_auc": 0.7556352228881821,
+    "brier": 0.21782060482557158,
+    "precision": 0.45625,
+    "recall": 1.0,
+    "f1": 0.6266094420600858,
+    "cost": 87,
+    "confusion": [
+      0,
+      87,
+      0,
+      73
+    ]
+  }
+}

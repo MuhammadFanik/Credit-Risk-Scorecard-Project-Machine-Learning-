@@ -1,0 +1,7 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+catboost_info/
+.ipynb_checkpoints/

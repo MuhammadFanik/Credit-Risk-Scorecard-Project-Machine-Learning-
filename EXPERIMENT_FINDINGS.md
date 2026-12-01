@@ -1,0 +1,3 @@
+# Findings
+Synthetic smoke run only: 800 generated rows; split [480, 160, 160]; champion Tuned Logistic; threshold 0.23; test ROC-AUC 0.800, AP 0.753, Brier 0.194, recall 0.986, precision 0.490; cost 80 vs 143 at 0.50. Confusion [TN, FP, FN, TP] = [12, 75, 1, 72]. These results are not evidence of actual credit-risk performance.
+See artifacts/smoke/leaderboard.csv for all 15 candidates. Low cost traded away precision; real run required. The 0.23 cutoff was selected on synthetic validation, not the test.

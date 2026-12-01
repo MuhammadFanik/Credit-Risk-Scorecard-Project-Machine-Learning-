@@ -1,0 +1,22 @@
+feature,decision_time,use,reason
+checking,assumed application-time,model,application or prior financial snapshot; verify provenance
+duration,assumed application-time,model,application or prior financial snapshot; verify provenance
+history,assumed application-time,model,application or prior financial snapshot; verify provenance
+purpose,assumed application-time,model,application or prior financial snapshot; verify provenance
+amount,assumed application-time,model,application or prior financial snapshot; verify provenance
+savings,assumed application-time,model,application or prior financial snapshot; verify provenance
+employment,assumed application-time,model,application or prior financial snapshot; verify provenance
+installment,assumed application-time,model,application or prior financial snapshot; verify provenance
+status,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+guarantor,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+residence,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+property,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+age,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+other_plans,assumed application-time,model,application or prior financial snapshot; verify provenance
+housing,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+credits,assumed application-time,model,application or prior financial snapshot; verify provenance
+job,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+dependents,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+telephone,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+foreign,not verified / excluded,exclude,conservative exclusion of demographic or additional proxy-rich attributes
+target,outcome only,exclude,label after outcome

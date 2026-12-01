@@ -1,0 +1,9 @@
+test_api (test_project.Tests.test_api) ... ok
+test_cost (test_project.Tests.test_cost) ... ok
+test_parity (test_project.Tests.test_parity) ... ok
+test_split_data (test_project.Tests.test_split_data) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.116s
+
+OK
